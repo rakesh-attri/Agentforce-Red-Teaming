@@ -66,7 +66,7 @@ export function DashboardPage({ onNavigate }: { onNavigate: (r: NavRoute) => voi
         <div className="stat-card">
           <div className="stat-label">Study Time Logged</div>
           <div className="stat-value">{state.studyHoursLogged} hrs</div>
-          <div className="stat-sub">Target: ~8–10 hrs/week</div>
+          <div className="stat-sub">Self-paced progress</div>
         </div>
         <div className="stat-card">
           <div className="stat-label">Capstone Readiness</div>
@@ -114,7 +114,7 @@ export function DashboardPage({ onNavigate }: { onNavigate: (r: NavRoute) => voi
       <section style={{ marginBottom: 24 }}>
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 14 }}>
           <h2 className="section-heading" style={{ margin: 0 }}>
-            26-Week Curriculum Roadmap
+            Course Curriculum Roadmap
           </h2>
           <span style={{ fontSize: '0.84rem', color: 'var(--text-muted)' }}>
             Select any phase to study theory & labs
@@ -133,7 +133,7 @@ export function DashboardPage({ onNavigate }: { onNavigate: (r: NavRoute) => voi
               >
                 <div className="phase-tile-top">
                   <span className="badge badge-teal">
-                    Phase {phase.number} · {phase.weeks}
+                    Phase {phase.number}
                   </span>
                   {stats.gatePassed ? (
                     <span className="badge badge-success">

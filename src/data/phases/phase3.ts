@@ -5,7 +5,6 @@ export const phase3: Phase = {
   number: 3,
   title: 'Phase 3 — Attack techniques',
   shortTitle: 'Attack Techniques',
-  weeks: 'Weeks 9–11',
   focus: 'Taxonomy, payload craft',
   goal: 'Build a categorised payload library you understand, not a copy-paste list. Pair theory with an Agentforce-specific inlet and a controlled lab test.',
   theoryTitle: 'Theory to Study Per Technique',

@@ -5,7 +5,6 @@ export const phase6: Phase = {
   number: 6,
   title: 'Phase 6 — Defense and hardening',
   shortTitle: 'Defense & CI',
-  weeks: 'Weeks 20–22',
   focus: 'Hardening, detection, regression',
   goal: 'Fix what you found and prove the fixes hold. A red teamer who cannot recommend workable controls is only half useful.',
   theoryTitle: 'Theory: Defense in Depth for Agents',

@@ -5,7 +5,6 @@ export const phase2: Phase = {
   number: 2,
   title: 'Phase 2 — Agentforce internals from an attacker’s view',
   shortTitle: 'Agentforce Internals',
-  weeks: 'Weeks 6–8',
   focus: 'Architecture and attack surface',
   goal: 'Know every place untrusted text can enter an Agentforce agent, and every thing the agent can do once hijacked.',
   theoryTitle: 'Theory',

@@ -44,7 +44,7 @@ export function Sidebar({
         </div>
         <div>
           <div className="brand-title">Agentforce Red Team</div>
-          <div className="brand-subtitle">26-Week Study Guide</div>
+          <div className="brand-subtitle">Interactive Study Guide</div>
         </div>
       </div>
 
@@ -107,7 +107,7 @@ export function Sidebar({
           <span>Capstone & Resources</span>
         </button>
 
-        <div className="nav-section-label">26-Week Curriculum</div>
+        <div className="nav-section-label">Course Curriculum</div>
         {PHASES.map((phase) => {
           const isCurrent = route.view === 'phase' && route.phaseId === phase.id;
           const isOpen = expandedPhase === phase.id || isCurrent;

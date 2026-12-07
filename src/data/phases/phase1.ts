@@ -5,7 +5,6 @@ export const phase1: Phase = {
   number: 1,
   title: 'Phase 1 — LLM and prompt injection foundations',
   shortTitle: 'Foundations',
-  weeks: 'Weeks 3–5',
   focus: 'How LLMs and prompt injection work',
   goal: 'Understand why prompt injection exists at all. An LLM receives instructions and data in one token stream and has no hard boundary between them.',
   theoryTitle: 'Theory',
@@ -28,7 +27,7 @@ export const phase1: Phase = {
       id: 'lab-1-1',
       number: 'Lab 1.1',
       title: 'Gandalf prompt-injection game',
-      duration: '3–4 hours (spread over the week)',
+      duration: '3–4 hours',
       sections: [
         {
           steps: [

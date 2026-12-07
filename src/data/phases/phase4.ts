@@ -5,7 +5,6 @@ export const phase4: Phase = {
   number: 4,
   title: 'Phase 4 — Python red-team harness',
   shortTitle: 'Python Harness',
-  weeks: 'Weeks 12–15',
   focus: 'Automation, scoring, tooling',
   goal: 'Replace manual poking with a repeatable tool: targets, attacks, mutators, scorers and reports, all in Python.',
   theoryTitle: 'Theory',

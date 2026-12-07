@@ -49,7 +49,7 @@ export function PhasePage({
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 10 }}>
           <div className="hero-eyebrow" style={{ marginBottom: 0 }}>
             <GraduationCap size={14} />
-            <span>Phase {phase.number} · {phase.weeks} · {phase.focus}</span>
+            <span>Phase {phase.number} · {phase.focus}</span>
           </div>
           <div style={{ display: 'flex', gap: 8 }}>
             <span className="badge badge-neutral">

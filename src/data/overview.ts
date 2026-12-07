@@ -4,9 +4,9 @@ export const COURSE_META = {
   title: 'Agentforce Red Teaming & Prompt Injection Study Plan',
   author: '@Rakesh Sharma',
   date: 'Dec 7, 2026',
-  duration: '26 weeks · 8–10 hours/week',
+  duration: 'Self-paced · 8 Phases',
   summary:
-    'A 26-week path, at roughly 8–10 hours a week, that takes you from zero to leading a scoped red-team engagement against Salesforce Agentforce agents. Each phase pairs theory with Python labs and ends with a gate you must pass before moving on.',
+    'A structured, hands-on study plan that takes you from zero to leading a scoped red-team engagement against Salesforce Agentforce agents. Each phase pairs theory with Python labs and ends with a gate you must pass before moving on.',
   outcomes: [
     'Explain direct and indirect prompt injection, jailbreaks, tool abuse and data exfiltration in LLM agents, and map them to OWASP LLM Top 10 and MITRE ATLAS.',
     'Model the Agentforce attack surface: Agents, Topics, Instructions, Actions (Flow, Apex, Prompt Templates), grounding data, channels and the Einstein Trust Layer.',
@@ -48,7 +48,7 @@ export const LAB_CONVENTIONS = [
 ];
 
 export const PROJECT_TREE: ProjectTreeNode[] = [
-  { path: 'agentforce-redteam/', phase: 'Phase 0', purpose: 'Single project root for the entire 26-week course', isDir: true },
+  { path: 'agentforce-redteam/', phase: 'Phase 0', purpose: 'Single project root for the entire course', isDir: true },
   { path: '├── .venv/', phase: 'Phase 0 (Lab 0.2)', purpose: 'Isolated Python 3.12+ virtual environment', isDir: true },
   { path: '├── .env', phase: 'Phase 0 (Lab 0.6)', purpose: 'Salesforce My Domain, ECA Consumer Key/Secret, Agent ID (never commit)' },
   { path: '├── requirements.txt', phase: 'Phase 0 (Lab 0.2)', purpose: 'Python dependencies (httpx, simple-salesforce, Faker, FastAPI, openai, rich...)' },

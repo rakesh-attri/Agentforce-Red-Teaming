@@ -5,7 +5,6 @@ export const phase0: Phase = {
   number: 0,
   title: 'Phase 0 — Prerequisites and lab setup',
   shortTitle: 'Setup',
-  weeks: 'Weeks 1–2',
   focus: 'Python, Salesforce basics, lab org',
   goal: 'A working Python environment, a free Agentforce-enabled org with one active custom agent, and the ability to talk to it from a script.',
   theoryTitle: 'Theory',
@@ -132,7 +131,7 @@ export const phase0: Phase = {
       id: 'lab-0-3',
       number: 'Lab 0.3',
       title: 'Python crash course if you are new',
-      duration: 'Week 1, 6–8 hours',
+      duration: '6–8 hours',
       intro: 'Skip this if you already write Python. Otherwise work through these, typing every example yourself:',
       sections: [
         {

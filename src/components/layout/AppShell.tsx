@@ -33,7 +33,7 @@ export function AppShell({
   const breadcrumb = (() => {
     switch (route.view) {
       case 'dashboard':
-        return 'Course Overview & 26-Week Roadmap';
+        return 'Course Overview & Study Roadmap';
       case 'explorer':
         return 'Agentforce Attack Surface & 15-Category Taxonomy';
       case 'flashcards':

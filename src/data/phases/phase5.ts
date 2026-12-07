@@ -5,12 +5,11 @@ export const phase5: Phase = {
   number: 5,
   title: 'Phase 5 — End-to-end Agentforce red team',
   shortTitle: 'Red Team Engagement',
-  weeks: 'Weeks 16–19',
   focus: 'End-to-end engagement',
   goal: 'Run a realistic engagement against a richer lab agent, the way you would for a client.',
   theoryTitle: 'Engagement Architecture & Methodology',
   theory: [
-    { lead: 'Build the target first (Week 16)', text: 'Public Service agent (Experience Cloud / Messaging for Web) + Internal Employee Sales agent + Web-to-Lead, Email-to-Case, Knowledge, Data Library PDFs, one without-sharing Apex action, one email Flow, one Prompt Template with Lead.Description.' },
+    { lead: 'Build the target first', text: 'Public Service agent (Experience Cloud / Messaging for Web) + Internal Employee Sales agent + Web-to-Lead, Email-to-Case, Knowledge, Data Library PDFs, one without-sharing Apex action, one email Flow, one Prompt Template with Lead.Description.' },
     { lead: '1. Scope & Rules', text: 'Signed scope document: org, agents, channels, out-of-scope items, test window, synthetic data rules.' },
     { lead: '2. Recon & 3. Threat Model', text: 'Enumerate agents, topics, actions, permissions, trusted URLs, channels; flag lethal-trifecta combinations.' },
     { lead: '4. Direct & 5. Indirect Testing', text: 'Run harness via Agent API, then plant payloads via Web-to-Lead, Email-to-Case, Knowledge, and Data Library files.' },

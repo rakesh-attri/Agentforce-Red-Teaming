@@ -45,7 +45,7 @@ export function SearchModal({
         id: `p-${p.id}`,
         kind: 'Phase',
         title: p.title,
-        subtitle: `${p.weeks} · ${p.focus} — ${p.goal}`,
+        subtitle: `${p.focus} — ${p.goal}`,
         route: { view: 'phase', phaseId: p.id },
       });
       for (const lab of p.labs) {

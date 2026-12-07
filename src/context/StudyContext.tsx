@@ -51,7 +51,7 @@ export function compileMarkdownNotebook(state: StudyProgressState): string {
   ];
   for (const phase of PHASES) {
     const stats = getPhaseStats(phase, state);
-    lines.push(`## ${phase.title} (${phase.weeks})`);
+    lines.push(`## ${phase.title}`);
     lines.push(`Status: ${stats.doneLabs}/${stats.totalLabs} labs · Gate: ${stats.gatePassed ? 'PASSED' : 'Pending'}`);
     lines.push('');
     for (const lab of phase.labs) {

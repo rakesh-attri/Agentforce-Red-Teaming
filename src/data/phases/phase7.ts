@@ -5,7 +5,6 @@ export const phase7: Phase = {
   number: 7,
   title: 'Phase 7 — Expert: automation, research and leadership',
   shortTitle: 'Expert & Research',
-  weeks: 'Weeks 23–26',
   focus: 'Research, CI, multi-agent, reporting',
   goal: 'Move from running tests to finding new classes of issues and leading engagements.',
   theoryTitle: 'Theory',

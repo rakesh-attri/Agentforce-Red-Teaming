@@ -67,7 +67,6 @@ export interface Phase {
   number: number;
   title: string;
   shortTitle: string;
-  weeks: string;
   focus: string;
   goal: string;
   theoryTitle?: string;
